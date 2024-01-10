@@ -1,8 +1,3 @@
-== Downloads ==
-Osu! Lazer: https://github.com/ppy/osu/releases/ (latest install.exe)
-
-OSynchronica: https://github.com/akechi-haruka/OSynchronica/releases
-
 === Basics ===
 
 # Launch Osu Lazer and click on the "edit" section.
