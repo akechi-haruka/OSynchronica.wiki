@@ -127,3 +127,5 @@ If you click twice on a given move note point, it will turn red, and switch curv
 Synchronica only supports linear and bezier curves. Anything else will not work.
 
 <img width="271" alt="Slider_Type_context_menu" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/ba5329e0-38c2-4f42-bd6f-cd4cf04d7001">
+
+__NOTOC__
