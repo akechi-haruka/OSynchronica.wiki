@@ -49,6 +49,7 @@ Note that, even though, the animation is shifted in the swipe direction, judgeme
 
 To create a smaller "Flick" note instead of a big "Swipe" note, select the note, and then turn on "Finish" from the Toggles menu. Orientation still works the same as with Swipe notes.
 
+<img width="153" alt="IJ64b(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/6418a67b-a150-45b1-8f74-419f9240eb4e">
 <img width="141" alt="IJ64s(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/795405c5-6015-45e9-ae0f-c38e2e8def06">
 
 ==== Holds ====
