@@ -26,6 +26,7 @@ Just create (a) timing point(s) in accordance to the song that you want to chart
 ===== Touch Notes =====
 Place a regular "HitCircle" object in Osu. The Osu playfield maps 1:1 to the entire available Synchronica screen space.
 
+<img width="400" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/c679bcdf-1809-4573-a204-edc023eb819f">
 <img width="400" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/804facd1-aa83-4bbe-ad3e-17e3a26972e8">
 
 ==== Moves ====
@@ -33,7 +34,8 @@ Place a regular "Slider" object in Osu, and set points where you want the move n
 
 Important: You can only use the "Linear" and "Bezier" slider types from the right-click context menu. You can also not use mixed sliders (red anchors).
 
-<img width="300" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/799aa4f4-18d2-4e27-82f8-1c81afe70598">
+<img width="400" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/799aa4f4-18d2-4e27-82f8-1c81afe70598">
+<img width="400" alt="IJ65p(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/28ec2dca-aecc-427d-bf97-8e9626101075">
 
 ==== Swipes and Flicks ====
 To create a swipe note, create a Slider with two anchors that points into the direction where the swipe should be performed towards.
@@ -42,6 +44,7 @@ The length of the slider note has no effect.
 
 Note that, even though, the animation is shifted in the swipe direction, judgement will still be performed from the point of where you placed the note.
 
+<img width="400" alt="IJ61Q(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/10c7f99f-8e63-41d5-9536-35be7c57f553">
 <img width="400" alt="IJ61Q(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/5b4cd106-e283-4b2c-aaa3-090da86fad3e">
 
 To create a smaller "Flick" note instead of a big "Swipe" note, select the note, and then turn on "Finish" from the Toggles menu. Orientation still works the same as with Swipe notes.
@@ -55,15 +58,18 @@ To create hold notes, create a slider. Direction and length does not matter. The
 
 The location of the slider will be the initial point. Again, rotation will not change the appearance inside Synchronica.
 
+<img width="214" alt="IJ6a1(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/fd7d2551-f408-4da6-bade-ca214ad7d5cc">
 <img width="300" alt="IJ67s(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/20c45a46-6f73-483d-bf31-5327352af5ff">
 
 ==== Multi-Touch ====
 To create note links (notes that need to be touched at the same time), just place them on the same tick/ms.
 
+<img width="300" alt="Grafik" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/3a7779a2-2918-4aee-921a-8bfe5919606a">
 <img width="300" alt="Grafik" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/7b003228-e226-4c1c-a3f5-cd249f1b5d1f">
 
 There are no restrictions for what notes you can actually link together, so go wild!
 
+<img width="300" alt="IJ605(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/e613c8c2-50c0-4b0b-b0d3-9bf703ba458d">
 <img width="300" alt="IJ605(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/0e058ac8-d0b1-4a91-abd5-ef13d4d5a74a">
 
 ''But compared to that mess, it should hopefully still be playable. :)''
