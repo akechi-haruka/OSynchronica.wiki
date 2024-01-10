@@ -1,0 +1,128 @@
+== Downloads ==
+Osu! Lazer: https://github.com/ppy/osu/releases/ (latest install.exe)
+
+OSynchronica: https://github.com/akechi-haruka/OSynchronica/releases
+
+=== Basics ===
+
+# Launch Osu Lazer and click on the "edit" section.
+# Fill in the chart details as follow:
+<img width="300" alt="Osu_Settings" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/ddeb49b5-e8d9-425b-b03b-0d05926fb2e9">
+## Background: If this is a static image, it will be used as an ingame static background. If this is any video file, it will be converted to CriWare format later and be played during gameplay. A background image can also be used as the song jacket image.
+## Audio Track: The music file.
+## Artist: Usually the artist, sometimes also the source this song was from. This shows up as "Details" in Synchronica.
+## Title: The song title.
+## Creator: unused
+## Difficulty Name: A numeric value of this chart's difficulty as displayed in Synchronica (e.g. "3")
+## Source: unused
+## Tags: At least one, up to 5, comma seperated, of: NONE, JPOP, VOCALOID, ANIME, GAME, CLASSIC, ORIGINAL, VARIETY
+##* Generally if a song does not match any of these categories, put it under "Original". Setting "None" will cause the song to not show up with default filters.
+##* Variety is generally used for Touhou etc.
+## None of the remaining settings are used.
+
+<img width="223" alt="Synchronica_Display" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/3d15b518-f4e9-424e-8c54-6aaa1f521225"> 
+
+=== Timing ===
+Just create (a) timing point(s) in accordance to the song that you want to chart. Except offset and BPM, none of the settings have an effect.
+<img width="400" alt="Osu_Timing_Setting" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/38b60744-9cf9-459b-943c-4f1a7e5d88c6">
+
+=== Object Placement ===
+
+===== Touch Notes =====
+Place a regular "HitCircle" object in Osu. The Osu playfield maps 1:1 to the entire available Synchronica screen space.
+
+<img width="400" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/804facd1-aa83-4bbe-ad3e-17e3a26972e8">
+
+==== Moves ====
+Place a regular "Slider" object in Osu, and set points where you want the move note to go. The end time is automatically calculated from the slider length.
+
+Important: You can only use the "Linear" and "Bezier" slider types from the right-click context menu. You can also not use mixed sliders (red anchors).
+
+<img width="300" alt="IJ5WJ(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/799aa4f4-18d2-4e27-82f8-1c81afe70598">
+
+==== Swipes and Flicks ====
+To create a swipe note, create a Slider with two anchors that points into the direction where the swipe should be performed towards.
+
+The length of the slider note has no effect.
+
+Note that, even though, the animation is shifted in the swipe direction, judgement will still be performed from the point of where you placed the note.
+
+<img width="400" alt="IJ61Q(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/5b4cd106-e283-4b2c-aaa3-090da86fad3e">
+
+To create a smaller "Flick" note instead of a big "Swipe" note, select the note, and then turn on "Finish" from the Toggles menu. Orientation still works the same as with Swipe notes.
+
+<img width="141" alt="IJ64s(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/795405c5-6015-45e9-ae0f-c38e2e8def06">
+
+==== Holds ====
+To create hold notes, create a slider. Direction and length does not matter. Then on the timing bar on the top of the screen, grab the black handle of that slider and drag it to the desired length of the hold note.
+
+<img width="214" alt="IJ6a1(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/168d4383-0dcc-429c-98dc-6bac7bb6e1d1">
+
+The location of the slider will be the initial point. Again, rotation will not change the appearance inside Synchronica.
+
+<img width="300" alt="IJ67s(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/20c45a46-6f73-483d-bf31-5327352af5ff">
+
+==== Multi-Touch ====
+To create note links (notes that need to be touched at the same time), just place them on the same tick/ms.
+
+<img width="300" alt="Grafik" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/7b003228-e226-4c1c-a3f5-cd249f1b5d1f">
+
+There are no restrictions for what notes you can actually link together, so go wild!
+
+<img width="300" alt="IJ605(1)" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/0e058ac8-d0b1-4a91-abd5-ef13d4d5a74a">
+
+''But compared to that mess, it should hopefully still be playable. :)''
+
+=== VTags ===
+TBA
+
+=== Converting ===
+
+# In Osu, select "File > Export Package". An explorer window will open with the packed song file.
+# Open a command prompt, navigate to where you have placed OSynchronica and execute the following:  <code>OSynchronica osz sync_data_dir song_id</code> where:  
+#*osz is the path to the exported .osz file from Osu.    
+#*sync_data_dir is the path to the data folder in your Synchronica copy.    
+#*song_id is an unused custom song slot above 600.   
+#*example: OSynchronica "C:\Users\Username\AppData\Roaming\osu\exports\Nico Nico Douga - Second Subway (Lunah).osz" "D:\GAMES\SDVX\sync\data" 601
+# Start the game and try your song. For faster testing, it's recommended to use the dev menu.
+
+=== Converter Parameters ===
+ OSynchronica 1.0.0
+ Copyright (C) 2022 OSynchronica
+   -v, --verbose             Set output to verbose messages.
+   --external-quiet          Output nothing for program invocations such as ffmpeg.
+   --stack-to-hold           Convert stacked notes to a hold note.
+   --spinner-to-hold         Convert spinners to a hold note.
+   --no-reverse-to-hold      Do not convert small fiddle sliders to a hold note.
+   --jacket                  Path to song jacket image.
+   --beatmap-jacket          Use the beatmap background as jacket (not recommended).
+   --clean                   Clean the output folder before conversion.
+   --no-video                Do not load videos.
+   --clone-vflip             don't
+   --tags                    Comma-seperated list of categories for this song. (Allowed: JPOP, VOCALOID, ANIME, GAME, CLASSIC, ORIGINAL, VARIETY)
+   --keep-wav                Keep the .wav file in the sound folder, even while having a nus3bank.
+   --help                    Display this help screen.
+   --version                 Display version information.
+   Input File (pos. 0)       Required. The file to convert
+   Output Folder (pos. 1)    Required. The folder to output converted song data to
+   Song ID (pos. 2)          Required. The song id to use in Synchronica. Has to be unique. Custom songs start at 600 and go up to 999.
+
+=== Common Warnings & Errors ===
+
+==== [BM2Fumen] WARN: No note links were created! ====
+This entire difficulty that has been converted does not have a single linked object (2 objects at the same tick/ms). Synchronica is a multi-touch game!
+
+==== [BM2Fumen] WARN: [ m:ss:mmm] X stacked object(s)! ====
+At the given time, you have stacked some hitobjects (possibly unintentionally) with Osu's note stacking feature. This is not supported in Synchronica, and - while it works - is painful to hit correctly.
+
+<img width="280" alt="Stacked_Notes" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/21f750bb-9638-4f27-b91b-4b3ada9dfaa3">
+
+==== [BM2Fumen] ERR: [ m:ss:mmm] Red anchors are not supported in Synchronica! ====
+If you click twice on a given move note point, it will turn red, and switch curve type. This is not supported in Synchronica and will your move note look different than expected. You can only have one curve type per slider. All anchors except the first one must be set to "Inherit".
+
+<img width="509" alt="Mixed_sliders" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/cd4c0eae-f6bd-4068-b278-6e5ffcdedb94">
+
+==== Unhandled exception. System.ArgumentException: unknown move pathtype: X ====
+Synchronica only supports linear and bezier curves. Anything else will not work.
+
+<img width="271" alt="Slider_Type_context_menu" src="https://github.com/akechi-haruka/OSynchronica/assets/46010460/ba5329e0-38c2-4f42-bd6f-cd4cf04d7001">
